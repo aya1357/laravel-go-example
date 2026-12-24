@@ -1,0 +1,14 @@
+{
+    "attributes.name": "名前",
+    "attributes.email": "メールアドレス",
+    "attributes.password": "パスワード",
+    "validation.required": ":attributeを入力してください。",
+    "validation.email": ":attributeの形で入力してください。",
+    "validation.unique": "この:attributeはもう使われています。",
+    "validation.max": ":attributeは:max文字までです。",
+    "validation.min": ":attributeは:min文字以上にしてください。",
+    "validation.confirmed": "2つの:attributeが同じではありません。",
+    "validation.password_too_long": ":attributeが長すぎます。",
+    "auth.failed": "メールアドレスかパスワードがちがいます。",
+    "auth.throttle": "まちがえすぎです。:seconds秒待ってください。"
+}

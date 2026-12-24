@@ -1,0 +1,14 @@
+{
+    "attributes.name": "name",
+    "attributes.email": "email address",
+    "attributes.password": "password",
+    "validation.required": "Please enter your :attribute.",
+    "validation.email": "Please enter a valid :attribute.",
+    "validation.unique": "This :attribute is already taken.",
+    "validation.max": "Your :attribute must be :max characters or fewer.",
+    "validation.min": "Your :attribute must be at least :min characters.",
+    "validation.confirmed": "The two :attribute fields don't match.",
+    "validation.password_too_long": "Your :attribute is too long.",
+    "auth.failed": "The email address or password is incorrect.",
+    "auth.throttle": "Too many attempts. Please wait :seconds seconds."
+}
